@@ -212,7 +212,7 @@ CI/CD는 코드 변경 사항을 효율적으로 통합(Continuous Integration) 
 - **Github Actions**를 통한 워크플로우 자동화
 - **AWS OIDC 기반 인증**을 통한 AWS 자격 증명
 - **Infracost**를 통한 리소스 변경에 따른 비용 예측
-- **Trivy(tfsec)**를 통한 인프라 보안 취약점 스캐너
+- **tfsec**를 통한 인프라 보안 취약점 스캐너
 
 ### 3) 파이프라인 구성
 
